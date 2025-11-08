@@ -1,0 +1,128 @@
+.thermometer-container {
+  text-align: center;
+}
+
+.thermometer-container h2 {
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 1.5rem;
+}
+
+.thermometer {
+  position: relative;
+  width: 80px;
+  height: 400px;
+  margin: 0 auto 30px;
+  display: flex;
+  justify-content: center;
+}
+
+.thermometer-scale {
+  position: absolute;
+  left: -60px;
+  top: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 10px 0;
+}
+
+.scale-mark {
+  display: flex;
+  align-items: center;
+}
+
+.scale-label {
+  font-size: 0.9rem;
+  color: #666;
+  font-weight: 500;
+}
+
+.thermometer-tube {
+  position: relative;
+  width: 30px;
+  height: 360px;
+  background: rgba(200, 200, 200, 0.3);
+  border-radius: 15px 15px 0 0;
+  overflow: hidden;
+  border: 2px solid #ddd;
+  margin-bottom: -10px;
+}
+
+.thermometer-mercury {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  transition: height 0.5s ease, background-color 0.5s ease;
+  border-radius: 15px 15px 0 0;
+}
+
+.thermometer-bulb {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 3px solid #ddd;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.5s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.bulb-inner {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.temperature-display {
+  margin-top: 20px;
+}
+
+.temp-value {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.temp-status {
+  font-size: 1rem;
+  color: #666;
+  padding: 8px 16px;
+  background: rgba(0, 0, 0, 0.05);
+  border-radius: 20px;
+  display: inline-block;
+}
+
+/* 반응형 디자인 */
+@media (max-width: 768px) {
+  .thermometer {
+    height: 300px;
+    width: 60px;
+  }
+
+  .thermometer-tube {
+    height: 260px;
+    width: 25px;
+  }
+
+  .thermometer-bulb {
+    width: 40px;
+    height: 40px;
+  }
+
+  .bulb-inner {
+    width: 24px;
+    height: 24px;
+  }
+
+  .temp-value {
+    font-size: 1.5rem;
+  }
+}
+
